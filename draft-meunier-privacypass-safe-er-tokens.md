@@ -11,8 +11,8 @@ workgroup: Privacy Pass
 venue:
   group: Privacy Pass
   type: Working Group
-  mail: privacypass@ietf.org
-  arch: https://mailarchive.ietf.org/arch/browse/privacypass/
+  mail: privacy-pass@ietf.org
+  arch: https://mailarchive.ietf.org/arch/browse/privacy-pass/
   github: thibmeu/draft-meunier-privacypass-safe-er-tokens
   latest: https://thibmeu.github.io/draft-meunier-privacypass-safe-er-tokens/draft-meunier-privacypass-safe-er-tokens.html
 
