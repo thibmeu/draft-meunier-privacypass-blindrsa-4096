@@ -4,16 +4,14 @@
 <meta charset="utf-8">
 <meta content="Common,Latin" name="scripts">
 <meta content="initial-scale=1.0" name="viewport">
-<title>TODO - Your title</title>
-<meta content="Your Name Here" name="author">
+<title>Privacy Pass Blind RSA (4096-bit) Tokens</title>
+<meta content="Thibault Meunier" name="author">
 <meta content="
-       TODO Abstract 
+       This document defines a publicly verifiable Privacy Pass token type
+using Blind RSA with a 4096-bit modulus. 
     " name="description">
 <meta content="xml2rfc 3.35.0" name="generator">
-<meta content="next generation" name="keyword">
-<meta content="unicorn" name="keyword">
-<meta content="AI-native" name="keyword">
-<meta content="draft-todo-yourname-protocol-latest" name="ietf.draft">
+<meta content="draft-meunier-privacypass-safe-er-tokens-latest" name="ietf.draft">
 <!-- Generator version information:
   xml2rfc 3.35.0
     Python 3.14.10
@@ -29,7 +27,7 @@
     requests 2.34.2
     wcwidth 0.9.6
 -->
-<link href="draft-todo-yourname-protocol.xml" rel="alternate" type="application/rfc+xml">
+<link href="draft-meunier-privacypass-safe-er-tokens.xml" rel="alternate" type="application/rfc+xml">
 <link href="#copyright" rel="license">
 <style type="text/css">@font-face {
   font-family: 'Lora';
@@ -1042,11 +1040,11 @@ svg {
 <table class="ears">
 <thead><tr>
 <td class="left">Internet-Draft</td>
-<td class="center">TODO - Abbreviation</td>
+<td class="center">Blind RSA (4096-bit) Tokens</td>
 <td class="right">December 2026</td>
 </tr></thead>
 <tfoot><tr>
-<td class="left">Here</td>
+<td class="left">Meunier</td>
 <td class="center">Expires 21 June 2027</td>
 <td class="right">[Page]</td>
 </tr></tfoot>
@@ -1055,30 +1053,31 @@ svg {
 <div id="internal-metadata" class="document-information">
 <dl id="identifiers">
 <dt class="label-workgroup">Workgroup:</dt>
-<dd class="workgroup">WG Working Group</dd>
+<dd class="workgroup">Privacy Pass</dd>
 <dt class="label-internet-draft">Internet-Draft:</dt>
-<dd class="internet-draft">draft-todo-yourname-protocol-latest</dd>
+<dd class="internet-draft">draft-meunier-privacypass-safe-er-tokens-latest</dd>
 <dt class="label-published">Published:</dt>
 <dd class="published">
 <time datetime="2026-12-18" class="published">18 December 2026</time>
     </dd>
 <dt class="label-intended-status">Intended Status:</dt>
-<dd class="intended-status">Informational</dd>
+<dd class="intended-status">Standards Track</dd>
 <dt class="label-expires">Expires:</dt>
 <dd class="expires"><time datetime="2027-06-21">21 June 2027</time></dd>
 <dt class="label-authors">Author:</dt>
 <dd class="authors">
 <div class="author">
-      <div class="author-name">Y. N. Here</div>
-<div class="org">Your Organization Here</div>
+      <div class="author-name">T. Meunier</div>
+<div class="org">Cloudflare</div>
 </div>
 </dd>
 </dl>
 </div>
-<h1 id="title">TODO - Your title</h1>
+<h1 id="title">Privacy Pass Blind RSA (4096-bit) Tokens</h1>
 <section id="section-abstract">
       <h2 id="abstract"><a href="#abstract" class="selfRef">Abstract</a></h2>
-<p id="section-abstract-1">TODO Abstract<a href="#section-abstract-1" class="pilcrow">¶</a></p>
+<p id="section-abstract-1">This document defines a publicly verifiable Privacy Pass token type
+using Blind RSA with a 4096-bit modulus.<a href="#section-abstract-1" class="pilcrow">¶</a></p>
 </section>
 <section class="note rfcEditorRemove" id="section-note.1">
       <h2 id="name-about-this-document">
@@ -1086,14 +1085,15 @@ svg {
       </h2>
 <p id="section-note.1-1">This note is to be removed before publishing as an RFC.<a href="#section-note.1-1" class="pilcrow">¶</a></p>
 <p id="section-note.1-2">
-        The latest revision of this draft can be found at <span><a href="https://example.com/LATEST">https://example.com/LATEST</a></span>.
-        Status information for this document may be found at <span><a href="https://datatracker.ietf.org/doc/draft-todo-yourname-protocol/">https://datatracker.ietf.org/doc/draft-todo-yourname-protocol/</a></span>.<a href="#section-note.1-2" class="pilcrow">¶</a></p>
+        The latest revision of this draft can be found at <span><a href="https://thibmeu.github.io/draft-meunier-privacypass-safe-er-tokens/draft-meunier-privacypass-safe-er-tokens.html">https://thibmeu.github.io/draft-meunier-privacypass-safe-er-tokens/draft-meunier-privacypass-safe-er-tokens.html</a></span>.
+        Status information for this document may be found at <span><a href="https://datatracker.ietf.org/doc/draft-meunier-privacypass-safe-er-tokens/">https://datatracker.ietf.org/doc/draft-meunier-privacypass-safe-er-tokens/</a></span>.<a href="#section-note.1-2" class="pilcrow">¶</a></p>
 <p id="section-note.1-3">
         Discussion of this document takes place on the
-        WG Working Group mailing list (<span><a href="mailto:WG@example.com">mailto:WG@example.com</a></span>),
-        which is archived at <span><a href="https://example.com/WG">https://example.com/WG</a></span>.<a href="#section-note.1-3" class="pilcrow">¶</a></p>
+        Privacy Pass Working Group mailing list (<span><a href="mailto:privacypass@ietf.org">mailto:privacypass@ietf.org</a></span>),
+        which is archived at <span><a href="https://mailarchive.ietf.org/arch/browse/privacypass/">https://mailarchive.ietf.org/arch/browse/privacypass/</a></span>.
+        Subscribe at <span><a href="https://www.ietf.org/mailman/listinfo/privacypass/">https://www.ietf.org/mailman/listinfo/privacypass/</a></span>.<a href="#section-note.1-3" class="pilcrow">¶</a></p>
 <p id="section-note.1-4">Source for this draft and an issue tracker can be found at
-        <span><a href="https://github.com/USER/REPO">https://github.com/USER/REPO</a></span>.<a href="#section-note.1-4" class="pilcrow">¶</a></p>
+        <span><a href="https://github.com/thibmeu/draft-meunier-privacypass-safe-er-tokens">https://github.com/thibmeu/draft-meunier-privacypass-safe-er-tokens</a></span>.<a href="#section-note.1-4" class="pilcrow">¶</a></p>
 </section>
 <div id="status-of-memo">
 <section id="section-boilerplate.1">
@@ -1145,21 +1145,42 @@ svg {
 <nav class="toc"><ul class="compact toc ulBare ulEmpty">
 <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.1">
             <p id="section-toc.1-1.1.1" class="keepWithNext"><a href="#section-1" class="auto internal xref">1</a>.  <a href="#name-introduction" class="internal xref">Introduction</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.1.2.1">
+                <p id="section-toc.1-1.1.2.1.1" class="keepWithNext"><a href="#section-1.1" class="auto internal xref">1.1</a>.  <a href="#name-conventions" class="internal xref">Conventions</a></p>
+</li>
+            </ul>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2">
-            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-conventions-and-definitions" class="internal xref">Conventions and Definitions</a></p>
+            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-blind-rsa-4096-bit-token-ty" class="internal xref">Blind RSA (4096-bit) Token Type</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3">
-            <p id="section-toc.1-1.3.1" class="keepWithNext"><a href="#section-3" class="auto internal xref">3</a>.  <a href="#name-security-considerations" class="internal xref">Security Considerations</a></p>
+            <p id="section-toc.1-1.3.1"><a href="#section-3" class="auto internal xref">3</a>.  <a href="#name-security-and-privacy-consid" class="internal xref">Security and Privacy Considerations</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4">
             <p id="section-toc.1-1.4.1"><a href="#section-4" class="auto internal xref">4</a>.  <a href="#name-iana-considerations" class="internal xref">IANA Considerations</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5">
-            <p id="section-toc.1-1.5.1"><a href="#section-5" class="auto internal xref">5</a>.  <a href="#name-normative-references" class="internal xref">Normative References</a></p>
+            <p id="section-toc.1-1.5.1"><a href="#section-5" class="auto internal xref">5</a>.  <a href="#name-references" class="internal xref">References</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5.2.1">
+                <p id="section-toc.1-1.5.2.1.1"><a href="#section-5.1" class="auto internal xref">5.1</a>.  <a href="#name-normative-references" class="internal xref">Normative References</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5.2.2">
+                <p id="section-toc.1-1.5.2.2.1"><a href="#section-5.2" class="auto internal xref">5.2</a>.  <a href="#name-informative-references" class="internal xref">Informative References</a></p>
+</li>
+            </ul>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.6">
-            <p id="section-toc.1-1.6.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-acknowledgments" class="internal xref">Acknowledgments</a></p>
+            <p id="section-toc.1-1.6.1"><a href="#appendix-A" class="auto internal xref">Appendix A</a>.  <a href="#name-test-vectors" class="internal xref">Test Vectors</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.6.2.1">
+                <p id="section-toc.1-1.6.2.1.1"><a href="#appendix-A.1" class="auto internal xref">A.1</a>.  <a href="#name-test-vector-1" class="internal xref">Test Vector 1</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.6.2.2">
+                <p id="section-toc.1-1.6.2.2.1"><a href="#appendix-A.2" class="auto internal xref">A.2</a>.  <a href="#name-test-vector-2" class="internal xref">Test Vector 2</a></p>
+</li>
+            </ul>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.7">
             <p id="section-toc.1-1.7.1"><a href="#appendix-B" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Author's Address</a></p>
@@ -1168,64 +1189,475 @@ svg {
 </nav>
 </section>
 </div>
-<div id="intro">
+<div id="introduction">
 <section id="section-1">
       <h2 id="name-introduction">
 <a href="#section-1" class="section-number selfRef">1. </a><a href="#name-introduction" class="section-name selfRef">Introduction</a>
       </h2>
-<p id="section-1-1">TODO Introduction<a href="#section-1-1" class="pilcrow">¶</a></p>
-</section>
-</div>
-<div id="conventions-and-definitions">
-<section id="section-2">
-      <h2 id="name-conventions-and-definitions">
-<a href="#section-2" class="section-number selfRef">2. </a><a href="#name-conventions-and-definitions" class="section-name selfRef">Conventions and Definitions</a>
-      </h2>
-<p id="section-2-1">The key words "<span class="bcp14">MUST</span>", "<span class="bcp14">MUST NOT</span>", "<span class="bcp14">REQUIRED</span>", "<span class="bcp14">SHALL</span>", "<span class="bcp14">SHALL NOT</span>", "<span class="bcp14">SHOULD</span>", "<span class="bcp14">SHOULD NOT</span>", "<span class="bcp14">RECOMMENDED</span>", "<span class="bcp14">NOT RECOMMENDED</span>",
+<p id="section-1-1">The Blind RSA token type 0x0002 defined in <span>[<a href="#RFC9578" class="cite xref">RFC9578</a>]</span> uses a 2048-bit
+RSA modulus. A 4096-bit modulus provides a larger safety margin against
+classical attacks. It does not provide post-quantum security.<a href="#section-1-1" class="pilcrow">¶</a></p>
+<div id="conventions">
+<section id="section-1.1">
+        <h3 id="name-conventions">
+<a href="#section-1.1" class="section-number selfRef">1.1. </a><a href="#name-conventions" class="section-name selfRef">Conventions</a>
+        </h3>
+<p id="section-1.1-1">The key words "<span class="bcp14">MUST</span>", "<span class="bcp14">MUST NOT</span>", "<span class="bcp14">REQUIRED</span>", "<span class="bcp14">SHALL</span>", "<span class="bcp14">SHALL NOT</span>", "<span class="bcp14">SHOULD</span>", "<span class="bcp14">SHOULD NOT</span>", "<span class="bcp14">RECOMMENDED</span>", "<span class="bcp14">NOT RECOMMENDED</span>",
 "<span class="bcp14">MAY</span>", and "<span class="bcp14">OPTIONAL</span>" in this document are to be interpreted as
 described in BCP 14 <span>[<a href="#RFC2119" class="cite xref">RFC2119</a>]</span> <span>[<a href="#RFC8174" class="cite xref">RFC8174</a>]</span> when, and only when, they
-appear in all capitals, as shown here.<a href="#section-2-1" class="pilcrow">¶</a></p>
+appear in all capitals, as shown here.<a href="#section-1.1-1" class="pilcrow">¶</a></p>
 </section>
 </div>
-<div id="security">
-<section id="section-3">
-      <h2 id="name-security-considerations">
-<a href="#section-3" class="section-number selfRef">3. </a><a href="#name-security-considerations" class="section-name selfRef">Security Considerations</a>
+</section>
+</div>
+<div id="token-type">
+<section id="section-2">
+      <h2 id="name-blind-rsa-4096-bit-token-ty">
+<a href="#section-2" class="section-number selfRef">2. </a><a href="#name-blind-rsa-4096-bit-token-ty" class="section-name selfRef">Blind RSA (4096-bit) Token Type</a>
       </h2>
-<p id="section-3-1">TODO Security<a href="#section-3-1" class="pilcrow">¶</a></p>
+<p id="section-2-1">Token type 0x0006 is publicly verifiable and uses a 4096-bit RSA
+modulus (Nk = 512). Implementations of this token type <span class="bcp14">MUST</span> use
+0x0006 in place of 0x0002 throughout the issuance protocol defined in
+<span><a href="https://rfc-editor.org/rfc/rfc9578#section-6" class="relref">Section 6</a> of [<a href="#RFC9578" class="cite xref">RFC9578</a>]</span>.<a href="#section-2-1" class="pilcrow">¶</a></p>
+<p id="section-2-2">When an Issuer advertises keys for multiple token types, the key
+selection rules in <span><a href="https://rfc-editor.org/rfc/rfc9578#section-4" class="relref">Section 4</a> of [<a href="#RFC9578" class="cite xref">RFC9578</a>]</span> apply separately to the
+keys for each token type.<a href="#section-2-2" class="pilcrow">¶</a></p>
 </section>
 </div>
-<div id="iana">
+<div id="security-and-privacy-considerations">
+<section id="section-3">
+      <h2 id="name-security-and-privacy-consid">
+<a href="#section-3" class="section-number selfRef">3. </a><a href="#name-security-and-privacy-consid" class="section-name selfRef">Security and Privacy Considerations</a>
+      </h2>
+<p id="section-3-1">The security and privacy considerations of <span>[<a href="#RFC9576" class="cite xref">RFC9576</a>]</span> and <span>[<a href="#RFC9578" class="cite xref">RFC9578</a>]</span>
+apply. In particular, the choice between token types 0x0002 and 0x0006
+can partition the Client anonymity set (<span><a href="https://rfc-editor.org/rfc/rfc9576#section-6.2" class="relref">Section 6.2</a> of [<a href="#RFC9576" class="cite xref">RFC9576</a>]</span>).
+See <span><a href="https://rfc-editor.org/rfc/rfc9577#section-3.2" class="relref">Section 3.2</a> of [<a href="#RFC9577" class="cite xref">RFC9577</a>]</span> for guidance on choosing consistently
+among challenges.<a href="#section-3-1" class="pilcrow">¶</a></p>
+<p id="section-3-2">For the same computational budget, an Issuer can sign fewer tokens of
+type 0x0006 than of type 0x0002.<a href="#section-3-2" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="iana-considerations">
 <section id="section-4">
       <h2 id="name-iana-considerations">
 <a href="#section-4" class="section-number selfRef">4. </a><a href="#name-iana-considerations" class="section-name selfRef">IANA Considerations</a>
       </h2>
-<p id="section-4-1">This document has no IANA actions.<a href="#section-4-1" class="pilcrow">¶</a></p>
+<p id="section-4-1">Note to the RFC Editor (remove before publication)<a href="#section-4-1" class="pilcrow">¶</a></p>
+<p id="section-4-2">If IANA assigns a different value, please coordinate with the author to
+replace 0x0006 and regenerate the test vectors.<a href="#section-4-2" class="pilcrow">¶</a></p>
+<p id="section-4-3">IANA is requested to add the following entry to the "Privacy Pass Token
+Types" registry (<span><a href="https://rfc-editor.org/rfc/rfc9577#section-6.2" class="relref">Section 6.2</a> of [<a href="#RFC9577" class="cite xref">RFC9577</a>]</span>).<a href="#section-4-3" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-4-4.1">
+          <p id="section-4-4.1.1">Value: 0x0006 (suggested)<a href="#section-4-4.1.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.2">
+          <p id="section-4-4.2.1">Name: Blind RSA (4096-bit)<a href="#section-4-4.2.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.3">
+          <p id="section-4-4.3.1">Token Structure: <span><a href="https://rfc-editor.org/rfc/rfc9577#section-2.2" class="relref">Section 2.2</a> of [<a href="#RFC9577" class="cite xref">RFC9577</a>]</span><a href="#section-4-4.3.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.4">
+          <p id="section-4-4.4.1">Token Key Encoding: DER-encoded SubjectPublicKeyInfo (SPKI) with the
+RSASSA-PSS OID (<span><a href="https://rfc-editor.org/rfc/rfc9578#section-6.5" class="relref">Section 6.5</a> of [<a href="#RFC9578" class="cite xref">RFC9578</a>]</span>)<a href="#section-4-4.4.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.5">
+          <p id="section-4-4.5.1">TokenChallenge Structure: <span><a href="https://rfc-editor.org/rfc/rfc9577#section-2.1" class="relref">Section 2.1</a> of [<a href="#RFC9577" class="cite xref">RFC9577</a>]</span><a href="#section-4-4.5.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.6">
+          <p id="section-4-4.6.1">Publicly Verifiable: Y<a href="#section-4-4.6.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.7">
+          <p id="section-4-4.7.1">Public Metadata: N<a href="#section-4-4.7.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.8">
+          <p id="section-4-4.8.1">Private Metadata: N<a href="#section-4-4.8.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.9">
+          <p id="section-4-4.9.1">Nk: 512<a href="#section-4-4.9.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.10">
+          <p id="section-4-4.10.1">Nid: 32<a href="#section-4-4.10.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.11">
+          <p id="section-4-4.11.1">Change Controller: IETF<a href="#section-4-4.11.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.12">
+          <p id="section-4-4.12.1">Reference: <a href="#token-type" class="auto internal xref">Section 2</a> of this document, <span><a href="https://rfc-editor.org/rfc/rfc9578#section-6" class="relref">Section 6</a> of [<a href="#RFC9578" class="cite xref">RFC9578</a>]</span><a href="#section-4-4.12.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-4-4.13">
+          <p id="section-4-4.13.1">Notes: Supports RSABSSA-SHA384-PSS-Deterministic and
+RSABSSA-SHA384-PSSZERO-Deterministic.<a href="#section-4-4.13.1" class="pilcrow">¶</a></p>
+</li>
+      </ul>
 </section>
 </div>
-<div id="sec-normative-references">
+<div id="sec-combined-references">
 <section id="section-5">
-      <h2 id="name-normative-references">
-<a href="#section-5" class="section-number selfRef">5. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
+      <h2 id="name-references">
+<a href="#section-5" class="section-number selfRef">5. </a><a href="#name-references" class="section-name selfRef">References</a>
       </h2>
+<div id="sec-normative-references">
+<section id="section-5.1">
+        <h3 id="name-normative-references">
+<a href="#section-5.1" class="section-number selfRef">5.1. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
+        </h3>
 <dl class="references">
 <dt id="RFC2119">[RFC2119]</dt>
-      <dd>
+        <dd>
 <span class="refAuthor">Bradner, S.</span>, <span class="refTitle">"Key words for use in RFCs to Indicate Requirement Levels"</span>, <span class="seriesInfo">BCP 14</span>, <span class="seriesInfo">RFC 2119</span>, <span class="seriesInfo">DOI 10.17487/RFC2119</span>, <time datetime="1997-03" class="refDate">March 1997</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc2119">https://www.rfc-editor.org/rfc/rfc2119</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="RFC8174">[RFC8174]</dt>
-    <dd>
+        <dd>
 <span class="refAuthor">Leiba, B.</span>, <span class="refTitle">"Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words"</span>, <span class="seriesInfo">BCP 14</span>, <span class="seriesInfo">RFC 8174</span>, <span class="seriesInfo">DOI 10.17487/RFC8174</span>, <time datetime="2017-05" class="refDate">May 2017</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc8174">https://www.rfc-editor.org/rfc/rfc8174</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="RFC9577">[RFC9577]</dt>
+        <dd>
+<span class="refAuthor">Pauly, T.</span>, <span class="refAuthor">Valdez, S.</span>, and <span class="refAuthor">C. A. Wood</span>, <span class="refTitle">"The Privacy Pass HTTP Authentication Scheme"</span>, <span class="seriesInfo">RFC 9577</span>, <span class="seriesInfo">DOI 10.17487/RFC9577</span>, <time datetime="2024-06" class="refDate">June 2024</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc9577">https://www.rfc-editor.org/rfc/rfc9577</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="RFC9578">[RFC9578]</dt>
+      <dd>
+<span class="refAuthor">Celi, S.</span>, <span class="refAuthor">Davidson, A.</span>, <span class="refAuthor">Valdez, S.</span>, and <span class="refAuthor">C. A. Wood</span>, <span class="refTitle">"Privacy Pass Issuance Protocols"</span>, <span class="seriesInfo">RFC 9578</span>, <span class="seriesInfo">DOI 10.17487/RFC9578</span>, <time datetime="2024-06" class="refDate">June 2024</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc9578">https://www.rfc-editor.org/rfc/rfc9578</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 </dl>
 </section>
 </div>
-<div id="acknowledgments">
+<div id="sec-informative-references">
+<section id="section-5.2">
+        <h3 id="name-informative-references">
+<a href="#section-5.2" class="section-number selfRef">5.2. </a><a href="#name-informative-references" class="section-name selfRef">Informative References</a>
+        </h3>
+<dl class="references">
+<dt id="RFC9576">[RFC9576]</dt>
+      <dd>
+<span class="refAuthor">Davidson, A.</span>, <span class="refAuthor">Iyengar, J.</span>, and <span class="refAuthor">C. A. Wood</span>, <span class="refTitle">"The Privacy Pass Architecture"</span>, <span class="seriesInfo">RFC 9576</span>, <span class="seriesInfo">DOI 10.17487/RFC9576</span>, <time datetime="2024-06" class="refDate">June 2024</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc9576">https://www.rfc-editor.org/rfc/rfc9576</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+</dl>
+</section>
+</div>
+</section>
+</div>
+<div id="test-vectors">
 <section id="appendix-A">
-      <h2 id="name-acknowledgments">
-<a href="#name-acknowledgments" class="section-name selfRef">Acknowledgments</a>
+      <h2 id="name-test-vectors">
+<a href="#appendix-A" class="section-number selfRef">Appendix A. </a><a href="#name-test-vectors" class="section-name selfRef">Test Vectors</a>
       </h2>
-<p id="appendix-A-1">TODO acknowledge.<a href="#appendix-A-1" class="pilcrow">¶</a></p>
+<p id="appendix-A-1">Both test vectors use RSABSSA-SHA384-PSS-Deterministic and the same
+Issuer key pair. The fields are defined in <span><a href="https://rfc-editor.org/rfc/rfc9578#appendix-A.2" class="relref">Appendix A.2</a> of [<a href="#RFC9578" class="cite xref">RFC9578</a>]</span>.<a href="#appendix-A-1" class="pilcrow">¶</a></p>
+<div class="alignLeft art-text artwork" id="appendix-A-2">
+<pre>
+skI:
+2d2d2d2d2d424547494e2050524956415445204b45592d2d2d2d2d0a4d49494a
+517749424144414e42676b71686b694739773042415145464141534343533077
+67676b7041674541416f49434151432b4c7953646875412f744e38370a32544a
+6735756b5a4b6b446f7338507a7a7552487a6b547130706368566b5165684a48
+504961424e554734492b384c2f7441384f6d71756f384f624d434367540a564d
+4850636855324c7168466b73782b4d4c4c4647554579584236674231744b6753
+6a52364b375744576b78534e796e596d2f6742546733766d6c58494538790a59
+317144336a375536414d716846552f466d656262686b4c5046542b7345486c74
+6b5a557757534a5068496a4f6d6b516374634b53596255545a4f64642b566c0a
+3771666c4743564f49773947637753397949666b2f485852664a364f31434771
+766244536553754e57417269774548564a65342b32796b4f627177355a672f70
+0a5273553534794c5342536b626f764a634441653930737a31684d637a705867
+2f797163647633676a326e647545573673472b52677174786749476b6662646f
+430a56304b62484c453969634a466a2f6e316669413179744437376451567255
+37643331737468424b2f71384d41597a3444716939492b4235695033564a4e66
+2b480a3852416d67645642526f463877686b4a2b715234484a64796f794a7230
+523155374c796e634f53387934796547617054304d3962636d456576534b6e67
+5131680a3635777955482f672f417a6e464563443978524d692f654563757764
+31706e634c2f314c6e6e78486d5269525850622b76544e5255334f6b74506772
+4b4955510a5a785473494f4e456577442f435a5059496f523576584e46523256
+4567486d56416c724632387141345047716a6f6f7265416432476c4a6d744475
+693352734c0a6956794534335966694c314f51467365725959734e6a2b31464d
+726157757a5479636870334a7975377851486c6737366c71393372532f4c7852
+5a42437241630a75585549626f504d5a4c4c683041646d2b446447506e627445
+59422f6a51494441514142416f49422f303149635a455a5935327336647a4b42
+43375538664d780a586844316b6f57585358666b634d4b685748315a4c767264
+6138787449584d3663497542537157384938756c306d636e5158552b63643170
+49754265527559420a616853425142422f357277454a56535656733244743146
+3477582b6151766c6561724f467770307a5058394c4e6b6c536c784a39797434
+752b66736a7473344a0a386f71325765334a423145706774616444354b4e6f2f
+31682f665a4636343144484e392f4c376f64687a587175685178552f43683371
+7a674761557a6d3572680a4b2b4c3036576c457366525430434e594c656c5538
+44744d4e486670695276395a3048626f6b354f4d692b4633356f6a6269512f58
+4c396e565a2f64683142590a66545a4d32303349687167636b476c772f465374
+6c6a646c4339354f6a6a2f48556e57636b4d324d78456a414e4e786971614239
+7a706d4f56496f734a6a4f330a46676f72426e4a4a6953726f59534e41513546
+77596351676c4c35386b69746157366c70476b3735714d2b5878673862556367
+6151526d53616172396b7238540a3159714e744c41775679397374756c706c56
+5050446e7370434c506751732f363864696c314a536b794a38594e354f797361
+553234352b74696d2f43476b35730a48454a415a546862434752387834514672
+4f55446f6247786d6e4374724b6874704a696a2f6150752b525068356c515a47
+6d6730476254304a706370485a522f0a6c6667384d444952596e625465495730
+467661533942574a3959304f506e494b534352794257563636654874484b6a6a
+4261797878516b6c5773694a595a74790a5a304e746a4b735a715451754c4372
+776e7639567272484f2b3574484a2b562b734f387831524b51475a334e6e3854
+2f4f414f524f4665664e6978514967334b0a3347757065344f6e503442534754
+4d516a4a454367674542414e496258786f61414c6a56455a6a5535526c6d5172
+55377633583067514b49497475354e6931370a70417230712f70635633636966
+667036414e744d5447712b436a486c4b444f365830756c5578644b6f77333461
+314c767a314c4747525970334d3943726473550a625437315146366354542b45
+454a3656442f76447830377564644d7837304b305a3438543841453167692f74
+4e4762393930446d6738576139306a6b496148750a432f636844584751354653
+56584471376271587a6534723146746e57422b6b7a5a6b466d6849456e387363
+2b2b465879354a674a754b2f4b58517a48513832490a724937336a554d4d4965
+324168623847504f36786f4458426358734848686b51617a5646443035387436
+7442492b7a42326655495a5045574a6a4e5a743778720a5949636d64726f3149
+3955653773477658705377483369435870564146356661373036694867366844
+3031644c65554367674542414f653576686d42677332570a6d5148505a496771
+39545943484b6276746b46632f6946333178566f4b4a46577961334b4976596c
+353662586437763853356c7473396e4a574c3274435332370a526c4172445253
+3071714438306e43476f724a6c6778773533507447466342633543634f677337
+50357646654173374d567270332f2f71594164746d42676f440a4167556f3742
+694c3544464d745150732b6f724b786447734244514e72323642512b425a5862
+73727965646d5a38715a78494263696e2f5435725141497371670a6c39744151
+6f4b795832436e466b554341736b4f3576765a4c62313979374d2f4532357071
+734a79677a645659584c3849574771653458436f46486753545a790a346d4665
+2b633566687141484a6a694f675450446f443839574539534271734447524a67
+3062446870316c4b67456d6649476e2f586a636f634d61302b4f4a6e0a72322b
+3366596c6f4d496b436767454241493437493055624a7a503459514978314b6b
+2b465a6830537563427a72653143737674644753543133666e4b2b692b0a7a43
+4d464158306e5442386f5a6d36344756537669576944475047766944457a5148
+413770414f762f59784f4f44744e75594841354d70793649562f4a73556c0a55
+42485953427669557343665276514337315935376e736366794a585839696872
+58446552655157746d4f44364e3544536e56596f662f706b7359483550376c0a
+452f7a435933344b3168755857534733536e484b74753542386b344270563939
+654a637935492f696271635270616d793977796f64426a5746654a756148316a
+0a34432f55476a5933646459722f6f574658316e6d6470534844647777314f7a
+503974494374647758576f484b33664a7169512b6f4133365576664b66736933
+5a0a76566b50714a634c4c5a37414833334832316c7a32735463323756436639
+427462567430345a554367674542414e415536504736624a7a306d4e305a514f
+744e0a742f67526d573047594b4439516d384855437132353462726168735849
+7148716b3851735243615966634a2b306a76464a467a6533786b6a7a4258394d
+7266660a4c454634426668707a66746f554832754d424f7263616a5651554d5a
+4d726c4830396632565973687a746550486c77473139514f48326f7148557849
+33516d460a78526e49436478476c77792b3354685577556d4536483351736754
+702b744d796c52476e305a674b304874376e68722f5333466a6c647069727a71
+417a376a520a4e2f68773066795275374b5549544d53614a4a36506372743379
+4d4d322f7655484b51356c564a4e756951626c4f5165537878367a514f4a306d
+4d68694379620a647961496850665162354475494233706c6a31554b51797a73
+5858685879723431752f46694d47546c4f5861484e356e414335504942636569
+466c48616746540a6742454367674542414c78724759467172636a726e62376e
+4152426a4c506e5a4e72372b394d643762785a5a737531777269564264585544
+635a2b65694a6f4c0a774948484a31737a444a495830484b5451767a36794f44
+3751545565476d632f47716e2b4f5235726554794a4c554f78774b736b444b34
+5672782b6e7a694e4c0a2f7948526e586767684f34506a70312f792f51734167
+452f6c7a474571584d2b7a776a516162676152534a546352776f6f70346d7273
+566c4e744a4c4c4857470a5845706c674c76394f4b7a3635726677597a63316d
+35676b77306572655a543061444f397376564b4339637574766352674c693974
+75387966626f51587975330a6d584a443345514e527638524576587a4e324261
+6b3954697742366d543538724b366f6b58424937757242624879745764485873
+335a4c71563455753861476e0a3676344c37464e37345a5667374b6d6254544d
+7162326b692b732f7264376b3d0a2d2d2d2d2d454e442050524956415445204b
+45592d2d2d2d2d0a
+pkI:
+30820252303d06092a864886f70d01010a3030a00d300b060960864801650304
+0202a11a301806092a864886f70d010108300b0609608648016503040202a203
+0201300382020f003082020a0282020100be2f249d86e03fb4df3bd93260e6e9
+192a40e8b3c3f3cee447ce44ead2972156441e8491cf21a04d506e08fbc2ffb4
+0f0e9aaba8f0e6cc08281354c1cf7215362ea84592cc7e30b2c51941325c1ea0
+075b4a8128d1e8aed60d693148dca7626fe0053837be6957204f32635a83de3e
+d4e8032a84553f16679b6e190b3c54feb041e5b64654c164893e12233a691072
+d70a4986d44d939d77e565eea7e518254e230f467304bdc887e4fc75d17c9e8e
+d421aabdb0d2792b8d580ae2c041d525ee3edb290e6eac39660fe946c539e322
+d205291ba2f25c0c07bdd2ccf584c733a5783fcaa71dbf7823da776e116eac1b
+e460aadc6020691f6dda0257429b1cb13d89c2458ff9f57e2035cad0fbedd415
+ad4edddf5b2d8412bfabc300633e03aa2f48f81e623f754935ff87f1102681d5
+4146817cc21909faa4781c9772a3226bd11d54ecbca770e4bccb8c9e19aa53d0
+cf5b72611ebd22a7810d61eb9c32507fe0fc0ce7144703f7144c8bf78472ec1d
+d699dc2ffd4b9e7c479918915cf6febd33515373a4b4f82b2885106714ec20e3
+447b00ff0993d8228479bd7345476544807995025ac5dbca80e0f1aa8e8a2b78
+07761a5266b43ba2dd1b0b895c84e3761f88bd4e405b1ead862c363fb514cada
+5aecd3c9c869dc9caeef1407960efa96af77ad2fcbc516410ab01cb975086e83
+cc64b2e1d00766f837463e76ed11807f8d0203010001
+</pre><a href="#appendix-A-2" class="pilcrow">¶</a>
+</div>
+<div id="test-vector-1">
+<section id="appendix-A.1">
+        <h3 id="name-test-vector-1">
+<a href="#appendix-A.1" class="section-number selfRef">A.1. </a><a href="#name-test-vector-1" class="section-name selfRef">Test Vector 1</a>
+        </h3>
+<div class="alignLeft art-text artwork" id="appendix-A.1-1">
+<pre>
+token_challenge:
+0006000e6973737565722e6578616d706c6520ea957c75bf1318f31c45b981ba
+a6e8f65bd8bc03d8773795330e6d6a75a94b28000e6f726967696e2e6578616d
+706c65
+nonce:
+ba14452e65a179394159f405cdde6e6c56e83ff5312943f0a33aea8e7d3d3c6d
+blind:
+4358e08cb08cf7e359ae57233c825646aac70caa09c897e97fbcf6c8aa3da72b
+57d460b1989d118628d944ec31efe13152b0226f324c641d88d062f38fd0dd62
+b23a3c0323eab9905ea4d1812968f08aae04e72da64589b648a0a4fb667d4ed9
+5f8abcc77d57147fc50d7962f5928bcf7f71ab488ceda246a96dcad13d8d5f98
+f89fab7893293d10d1451bef4a009a4917181aaa9e5909eb49c7e8a4522dca89
+852255be56e30a79352fd6a8eeecad2fc7c41906aaebb4fae0cc42946f2ee99b
+26c5c923d89c060e6dc1cffe4af4cf5383b8143a2e200b4c50e9593c245dc2ef
+86e629715194f7c4b29ce714559d0135c06fdcc40e58912bbe74fb2d8fa4636a
+c7ffe82960cf3bbfedc29dbf9240d0737c3203ba74af7f8c9b1dae3de1ecee03
+2b12fffec1157d330219714e7cb203776f3650732f8c5880ff6ebc5e640a7eb6
+6dc75ec907c9f808f4cac38ab3a281942b785ba9d360e396f1ed2cf9a4b81a6a
+a8eb405e97fa5ccc02dfec4e4b8bd7b70c9f6900771806d7dbd2c9646bbd0599
+d84931dd656b7270234f9afebc87a3d28d5648dcc529bc1bc34667e20285a6d4
+8b86d7671278fb9f4918e7c43f51e5ed0f99ea98d16c1c2d338a1f1682437d22
+dd6bb5d28e7f279324c6cfde71050b75f7df845b68bb9d3407332250d4557167
+5ff4d33eb1a87bd948eaa4c320df358b3996e9ab5b336356b5d0d7eaef0a3c4d
+salt:
+722c733a15f66d89aa02fe27d3f4e591ff331756d6c2716c704ed4c0905dba5a
+4092b3149d9aef08610242442263159a
+token_request:
+0006ad211875d4c87074be92f3d2e606f2a71d12a55d8dbc89f94426b4d378b9
+ff648e645b9a293bfce29dce841779a640e75dce74749c17c5be1730c8b13a74
+c073c34173f1d501bc9f6c5bd8bb797b838e465fb13f1e05a26d7bfe159a30e0
+6d14f080a6ab017a565cff640111e25e05ebefe4bf1c59231d3ac930376afee3
+f0f22178cf46c278498d8956f6188d5f01351a7b729ab326073ee664437e7888
+2ca8d4a4e9b6b43bca7815059da929d983b355c3fc6e8a8fa383db6aee39676d
+3153d764eeabb9e7948663268cb71a188dcf04b4004aa1df5acc1f494aeccdc0
+95164573c2b1c9d0cee218a8dc3bd84a9e8047f9f589b933eebe952cf3be9b5e
+31147cc40a76e7f2a35cc919a3fa03d1ed28e4b92611775ecbf3bcf435541e17
+c327d8bfce94280968d387cb6033df31b4b878d2a7e6f196cc527ac339d78729
+7f594333e368c9ab09a92788c287cbcac7d08e351a39b3df826cc533317833d2
+0725aa6e2771f6386cc003841573d7f78518287a0344e25303d5f3d9cfc60edc
+315e385c833cdb2faa6484e1fd9dea3727ff85bfa9b9e94c1d0fbd842b6dd474
+8d30206f08e1facb9e5c236ab213e7d944980f79dd12860a33710a708c3da846
+670ed2a992406c65e0f52bf44750458a0bd90a440f7c102b3371cfc7a04d91b4
+cd7f967f7c2045c1a0cd684b7b532d82fa57ba7bb7cfc637b1842f5413bc8c37
+b6a361
+token_response:
+527dee9e5e58c3fb569f7c95ef7dd050926249d56d1b62907dc6d87d343e8884
+3648a4909bbd883b237561e0d8b81c3876659577c57ae1f718f665cc604bcda6
+8291c3934cb78a6252b12001717491f66b0027d86b4021d7019684d65f6f4c0e
+21096aeb1e5af35fcfd5c1d2a51a883214ba6b553ceb43ec7f2808f5b0e39ba8
+978275d0a92a1adf2d2898c70a2b8aacadcfb5bdb19be366ac34492d592dcd8a
+6e97b0552b30bb8283040d191a406785098fdc250a65c5460a5802a84bd1aca6
+c9aff45aaac7737ae7152051e843c114362301fa6f8fef96d3d6b3b394ddef1f
+5bdd88ddfa49d95b14e6a5d2bbe2f7b4f42b63f0760b9195c75a015affc4a8ac
+4e39c46f923ebdcd96b5f04b9d31f1297d4dfb1e051b644fcef21b36f1dc13a7
+c63cfd44e0614a53b924b4ecf2dcba49ee014b8487d1318e1c8a7ed0bd9da0f8
+172163b1671caa3276a94714fbb953b747e7b5e68ccc5542d6de211414376a00
+010ed1ae036b49a0330091e465801a7cd3e50c1ada647745649a06a53f8bcd57
+8b7ff0d005ffffa8ceca5edf176d23eb7f870fbcba754fbf166aa7bcaf8c5683
+635cc52a23c7b1756f2fe967ccb50d8ea0a3d2c9ce1a0fab903851103b19dbe6
+49e7c912b2e63815df4fe2fb9ffd787b1be8d9e040a403f4bec1652b3856dcab
+97968b208bbcd488b6764df05324b878101d55a6045000bb6b63137d3ca4bb75
+token:
+0006ba14452e65a179394159f405cdde6e6c56e83ff5312943f0a33aea8e7d3d
+3c6d7e0f8c5095091c2b5661967bdd013d8f3f3c0a9e38ed17d3b320d2e1e686
+20c630e76e46774f0cffddc8c1ef789bf9fc731a7138c944a2f95d5f577cb4a1
+12ad0176df8e424314b85b19299644a6d6613998060edece8a01e8a5b55e6234
+fb4102755d5e9f3c47f62779f0ebe10514b60b47905a1e4f1be71171c5fcf397
+706e6328867092ce13502f8ea1ca60249576c50a6db1ebefba8e85ff6a8589ec
+30138e5e9a2e1050f113b305751b4662ec27eeed4b46567264ba1464f8abb01a
+8f8a29bebfeb1a7ebc335e2903332629e7de36db90f702c632f98e998c6311ea
+f936e1e00a5cb8b1e46ce215b20deffc6cbb96a4ef177d3d7d562c1301dd419d
+bc13ce971c0eaeaa4f5f4dbec15cede482fe07f554570620454097febe1b672b
+c905511627b31dd60f4cb5040245acbe856480adca298fffe7c764b957401000
+e67ab35a4ad5c8f2fcc6006faecc0b9835c2207956d30c3d3df5dac45a4a7442
+e13d3fef9601f1e49778b71328b187d2c17c5bf2da0f2ef0fd0fc5e7543121c3
+57480ba9054a1b0e4362b248a19a0045447edba99795c9020ed9cae1ad522395
+2639fe9c5f5e61f46f6dd7243a9b509cc117a079f6d95626bff7d5e64ae934c3
+47c322d6645ee182b4f332e03a039e49498515c6367f14909b3cb7ba9be57d8b
+7b28c499148a8dbb58da72556aef6af02517775e8dfbf7fde66ebad347e23bd2
+56625fb387b745e59a1758f5308fc51e4af49078a8a7db22d6f5f00075a1eea8
+482a2a854a30dbdf4eb7a10b094aed53450eff22dafe7f7cf69f482b32dab58d
+8be1
+</pre><a href="#appendix-A.1-1" class="pilcrow">¶</a>
+</div>
+</section>
+</div>
+<div id="test-vector-2">
+<section id="appendix-A.2">
+        <h3 id="name-test-vector-2">
+<a href="#appendix-A.2" class="section-number selfRef">A.2. </a><a href="#name-test-vector-2" class="section-name selfRef">Test Vector 2</a>
+        </h3>
+<div class="alignLeft art-text artwork" id="appendix-A.2-1">
+<pre>
+token_challenge:
+0006000e6973737565722e6578616d706c6500000e6f726967696e2e6578616d
+706c65
+nonce:
+9f3cdcc72d2d13cb071389dcf8cddc8e8fc086541dd5377eea2edb63cdbd3c20
+blind:
+94002d73fa40f61be57b0653b12b16946c774713ebea8225e107798652800363
+5cc704fc2af69cc41d926ef0e6cfd3cf24a1843ef9aa0257a03e9cbd8912f058
+62713a72bebb0f71e1cb8ff9ede86953a7cfa849f7f01d082ed4f8ae43ba30a7
+ca2d21a148d7fe29d317554872c440a2176b9cfa41523f1877b3bf238124e0ec
+962d809c7de9fad35a4102acf30ff791baed4aa79cbf1fde7f47d350cf484d7c
+e5fd26e17c50d7eb16bb32df26a8d27aee23f55bf7aec08e5044cfe9d29b724a
+aa08154000593c8e72275ef2be8c6fda84ff44f0e5832ef9c889c02d34aa31de
+5f1447a50aa221ed80a8a985bbfbf5dbfe4bdadf42d47f9f33a4bdec6b1a6c1a
+97fe54a0e0357bf783ffb3b0dc5597291bfd850785c6e8254d7c3cce100c5270
+e77b28cdd1e43f479845627161c4c2fe2eb5318d51aa9d1c1e58caf5a6deeda8
+025e94463ebf6c0e43fa1b099ad2f47f6142ed6ba61c386ecd8cb795bf56bdb1
+d6563104209ec93250b80a0eec50d03121801dde37afeb57904e27aa1cf62ab6
+2b996a34038e47d94174382a0811aaecefea0cd4ac613e1f96aaab27b8ad40ef
+9bc6b11e511affb534e2037805597ce530b611f8392d4a7daec96c2b3b17708e
+2cb9ba4fd759c6f9a06633dc6327eb5782b0a4705d1fa7c1d7ef8c676e3556f8
+f92c8c5a3e1933ebef0cf3c76d7e86f842c1bdb1de61aa8d6f9d415d6bb82af2
+salt:
+89a21fe6d7e4b46ef83268e7178f296af5d9206430ef5c60f19e545dc80ad8b3
+0de678bdbb25a943c388ef0da570cbef
+token_request:
+0006ada2e308881e8916f2120da9d154c1846f26770ad89af178a9bcd8914890
+3da9aaaa60377c36b0e9bc8b4f17febb5e7405a072f87e453d4298a1391a2401
+80ea6475c9d471c06971be1ce03b58e343645ad912a587c5b25e77559482a599
+7d6d73c73d446f7939440702a21c0158490d95ac5d98da885bb03fe1045c6146
+6239998177ae4569c9cfd8a5ae2a97111e65c317f216c8e55ac374e4ee73b1d3
+493edfe7d66f05a721d23e9d467ac9bc57fb094c0a3087e13d1fa39cf99ea836
+228f1e7c8c331049a69341989515e204061ba9238100de3ca4b1cc27d2599f70
+a6973ab372b04499cfed45bd8f706d5068cd22e3bc1837545002651bd33993c8
+27322e1ba38ada52046cf2253a4a1644f100a7d0555f6966369d2efd05ff7334
+91e0d8b3ef52275479fe8db3620a980e0e149a68c7a06df6440a8e6d7cc0660d
+d623ebe5c271c5984050f53c9a05a6b07c538177c17b173ffd7f0805153c7be4
+6ecfff0dbc32e45f915d6035e5a47cfc32351c829524163179f0dbef97d6870f
+e9c8b97aaba4a3d29aba9d5be3e51292bdc0aa1df1786b2af44defb6f53d6026
+a5c02441af9a67ad6875da6f37131270db827b390a07250c5c34734429fcb180
+4c3a5034530d62901b7291c26dcad1baf291eb6028fdeb9ec19d215dca392a98
+6648917babf99aa307a4349d00e1191011fd50b93541188efe4383a49e15e8d7
+71264b
+token_response:
+3d8b5002d0712f761f24938d2aefb11fa6ec12729008e1368d9c19a37b3245be
+e25daa215c20818c30c4863b86395f7ada572b0d16c3a44ff48c526fd84dc376
+6d7e369e4ebc4ad98ba9d6ec60795170af4dcfb6bd15e9619a1c64846bc29f01
+aa0a5b32cd03f148995029e38e6990b993eaff95dc0d6157a10b4662ac5d85b7
+f6340680f9fbc086cc2f95dacb429a2686dfa7de468413ccd6f7b6adee38cb69
+2c11a271d7c0206595b5bfcaf75c581fb6051065cc0b8364570f7fd6cf7e0508
+61fe3f848f26a39d137113b07d07d8da2c2994cb7f91b10b469ddd92b73b4d8a
+b0b0ccb0dd0ca5923b4d1ac7a7113402e8966a723bf1152e89fcee5b4897d818
+5cd8b63131e12a8c9ae3ad293cb739ecbf2c29500e177615b3eb2da3cc0e17f6
+e8de5ce05ac8144697de3324801a944bc807661e6d38b350da776769e47abb59
+0a4353e8f6369c17d88c8238d5badd0a42fa837f174c6656448463a6fd386636
+88abb5890eee18cfd8ba47c43c5d9cf10283831e13c3cf01bca83c3426c64001
+f9174cbffb88c3b7371f578d227fb4b18f86e66fcb420c1edeeff36a9d159fce
+b5a4661b38b18b68d780fc115e13719c9d686afcfc2ea8e3d9e11b13443b62be
+ab170b2defd3e389ba1ad3a57fe9cd9cc21391782ec7393d9cfb606e66737cbc
+3514b198bbb31983f3c024f2ac1067fe1a897a6544e412989c0364a9eb0edb97
+token:
+00069f3cdcc72d2d13cb071389dcf8cddc8e8fc086541dd5377eea2edb63cdbd
+3c2065164cc2cdf7510f2468400230dca797566f8bc40081b4c3c8c911eebe11
+3e8130e76e46774f0cffddc8c1ef789bf9fc731a7138c944a2f95d5f577cb4a1
+12ad314d4108627138aac26a292e91a3267d931ce1b721a33afe424bd0a260c3
+df600c1b9077577ef489feb8687854d092c996c6a32d5b72829e334ad8f20724
+a7bebe5ea08025f923b4e48c2109a52612a90d3db0e59179573cecc7f2bfab63
+94231813e5a09706cf8ca697e93ee4a64ddf434994fef3807ef2f2d2ae91bb93
+3ea8e328b050983fd446a0509893154984493a994844ed9ef4318576e4cb23b0
+e9580b88594fcccac87d8202e433bb1bb17ac72fef471b21c64e69f01a7f516c
+f18aac319dedfbfcc09319a5c99ae63ba29b7c1a01c8ec7b5b22d39052b1d455
+ee618ae440c9753e829e2c3974bad8d0990e84424a8a20301337cbb5258a4013
+46dd4c4a7345594e5b62a5e88bdbb66cd571c8bfef8b4edb47b2368a5f5faf2b
+bb072dfa6e80696d45e6032690e6a9af6bb12f521e6886c50ce93eaa67087102
+e31e62500794ae1b04aff75345e63e33f0d5a5eeee9ef6d29924895ce0a5b19b
+c899fcc4f9e894ec072f88d733ed387fcc7d7931122651e9b365e2522d92807f
+2993d9023ad2fda4b43321322e661111df290a64a13ab8662327ca0027cd2db6
+7743404839f26d0d6af043b7a05eb9e5a8378428a8871773b829676fa9b507b9
+a993b05db420e3725822e613f79610b4109b6316c3aaa26f1d40d54343eec085
+50ef32850c8c2a8d74a7dc77e9fd5c67f383ee6b3ea5a092cb15cc00b48204fc
+90eb
+</pre><a href="#appendix-A.2-1" class="pilcrow">¶</a>
+</div>
+</section>
+</div>
 </section>
 </div>
 <div id="authors-addresses">
@@ -1234,11 +1666,11 @@ appear in all capitals, as shown here.<a href="#section-2-1" class="pilcrow">¶<
 <a href="#name-authors-address" class="section-name selfRef">Author's Address</a>
       </h2>
 <address class="vcard">
-        <div dir="auto" class="left"><span class="fn nameRole">Your Name Here</span></div>
-<div dir="auto" class="left"><span class="org">Your Organization Here</span></div>
+        <div dir="auto" class="left"><span class="fn nameRole">Thibault Meunier</span></div>
+<div dir="auto" class="left"><span class="org">Cloudflare</span></div>
 <div class="email">
 <span>Email:</span>
-<a href="mailto:your.email@example.com" class="email">your.email@example.com</a>
+<a href="mailto:ot-ietf@thibault.uk" class="email">ot-ietf@thibault.uk</a>
 </div>
 </address>
 </section>
