@@ -11,7 +11,7 @@
 using Blind RSA with a 4096-bit modulus. 
     " name="description">
 <meta content="xml2rfc 3.35.0" name="generator">
-<meta content="draft-meunier-privacypass-safe-er-tokens-latest" name="ietf.draft">
+<meta content="draft-meunier-privacypass-blindrsa-4096-latest" name="ietf.draft">
 <!-- Generator version information:
   xml2rfc 3.35.0
     Python 3.14.10
@@ -27,7 +27,7 @@ using Blind RSA with a 4096-bit modulus.
     requests 2.34.2
     wcwidth 0.9.6
 -->
-<link href="draft-meunier-privacypass-safe-er-tokens.xml" rel="alternate" type="application/rfc+xml">
+<link href="draft-meunier-privacypass-blindrsa-4096.xml" rel="alternate" type="application/rfc+xml">
 <link href="#copyright" rel="license">
 <style type="text/css">@font-face {
   font-family: 'Lora';
@@ -1045,7 +1045,7 @@ svg {
 </tr></thead>
 <tfoot><tr>
 <td class="left">Meunier</td>
-<td class="center">Expires 21 June 2027</td>
+<td class="center">Expires 22 June 2027</td>
 <td class="right">[Page]</td>
 </tr></tfoot>
 </table>
@@ -1055,15 +1055,15 @@ svg {
 <dt class="label-workgroup">Workgroup:</dt>
 <dd class="workgroup">Privacy Pass</dd>
 <dt class="label-internet-draft">Internet-Draft:</dt>
-<dd class="internet-draft">draft-meunier-privacypass-safe-er-tokens-latest</dd>
+<dd class="internet-draft">draft-meunier-privacypass-blindrsa-4096-latest</dd>
 <dt class="label-published">Published:</dt>
 <dd class="published">
-<time datetime="2026-12-18" class="published">18 December 2026</time>
+<time datetime="2026-12-19" class="published">19 December 2026</time>
     </dd>
 <dt class="label-intended-status">Intended Status:</dt>
 <dd class="intended-status">Standards Track</dd>
 <dt class="label-expires">Expires:</dt>
-<dd class="expires"><time datetime="2027-06-21">21 June 2027</time></dd>
+<dd class="expires"><time datetime="2027-06-22">22 June 2027</time></dd>
 <dt class="label-authors">Author:</dt>
 <dd class="authors">
 <div class="author">
@@ -1085,15 +1085,15 @@ using Blind RSA with a 4096-bit modulus.<a href="#section-abstract-1" class="pil
       </h2>
 <p id="section-note.1-1">This note is to be removed before publishing as an RFC.<a href="#section-note.1-1" class="pilcrow">¶</a></p>
 <p id="section-note.1-2">
-        The latest revision of this draft can be found at <span><a href="https://thibmeu.github.io/draft-meunier-privacypass-safe-er-tokens/draft-meunier-privacypass-safe-er-tokens.html">https://thibmeu.github.io/draft-meunier-privacypass-safe-er-tokens/draft-meunier-privacypass-safe-er-tokens.html</a></span>.
-        Status information for this document may be found at <span><a href="https://datatracker.ietf.org/doc/draft-meunier-privacypass-safe-er-tokens/">https://datatracker.ietf.org/doc/draft-meunier-privacypass-safe-er-tokens/</a></span>.<a href="#section-note.1-2" class="pilcrow">¶</a></p>
+        The latest revision of this draft can be found at <span><a href="https://thibmeu.github.io/draft-meunier-privacypass-blindrsa-4096/draft-meunier-privacypass-blindrsa-4096.html">https://thibmeu.github.io/draft-meunier-privacypass-blindrsa-4096/draft-meunier-privacypass-blindrsa-4096.html</a></span>.
+        Status information for this document may be found at <span><a href="https://datatracker.ietf.org/doc/draft-meunier-privacypass-blindrsa-4096/">https://datatracker.ietf.org/doc/draft-meunier-privacypass-blindrsa-4096/</a></span>.<a href="#section-note.1-2" class="pilcrow">¶</a></p>
 <p id="section-note.1-3">
         Discussion of this document takes place on the
-        Privacy Pass Working Group mailing list (<span><a href="mailto:privacypass@ietf.org">mailto:privacypass@ietf.org</a></span>),
-        which is archived at <span><a href="https://mailarchive.ietf.org/arch/browse/privacypass/">https://mailarchive.ietf.org/arch/browse/privacypass/</a></span>.
-        Subscribe at <span><a href="https://www.ietf.org/mailman/listinfo/privacypass/">https://www.ietf.org/mailman/listinfo/privacypass/</a></span>.<a href="#section-note.1-3" class="pilcrow">¶</a></p>
+        Privacy Pass Working Group mailing list (<span><a href="mailto:privacy-pass@ietf.org">mailto:privacy-pass@ietf.org</a></span>),
+        which is archived at <span><a href="https://mailarchive.ietf.org/arch/browse/privacy-pass/">https://mailarchive.ietf.org/arch/browse/privacy-pass/</a></span>.
+        Subscribe at <span><a href="https://www.ietf.org/mailman/listinfo/privacy-pass/">https://www.ietf.org/mailman/listinfo/privacy-pass/</a></span>.<a href="#section-note.1-3" class="pilcrow">¶</a></p>
 <p id="section-note.1-4">Source for this draft and an issue tracker can be found at
-        <span><a href="https://github.com/thibmeu/draft-meunier-privacypass-safe-er-tokens">https://github.com/thibmeu/draft-meunier-privacypass-safe-er-tokens</a></span>.<a href="#section-note.1-4" class="pilcrow">¶</a></p>
+        <span><a href="https://github.com/thibmeu/draft-meunier-privacypass-blindrsa-4096">https://github.com/thibmeu/draft-meunier-privacypass-blindrsa-4096</a></span>.<a href="#section-note.1-4" class="pilcrow">¶</a></p>
 </section>
 <div id="status-of-memo">
 <section id="section-boilerplate.1">
@@ -1114,7 +1114,7 @@ using Blind RSA with a 4096-bit modulus.<a href="#section-abstract-1" class="pil
         time. It is inappropriate to use Internet-Drafts as reference
         material or to cite them other than as "work in progress."<a href="#section-boilerplate.1-3" class="pilcrow">¶</a></p>
 <p id="section-boilerplate.1-4">
-        This Internet-Draft will expire on 21 June 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
+        This Internet-Draft will expire on 22 June 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="copyright">
