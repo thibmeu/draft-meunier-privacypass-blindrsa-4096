@@ -1,7 +1,7 @@
 ---
 title: Privacy Pass Blind RSA (4096-bit) Tokens
 abbrev: Blind RSA (4096-bit) Tokens
-docname: draft-meunier-privacypass-safe-er-tokens-latest
+docname: draft-meunier-privacypass-blindrsa-4096-latest
 category: std
 submissiontype: IETF
 ipr: trust200902
@@ -13,8 +13,8 @@ venue:
   type: Working Group
   mail: privacy-pass@ietf.org
   arch: https://mailarchive.ietf.org/arch/browse/privacy-pass/
-  github: thibmeu/draft-meunier-privacypass-safe-er-tokens
-  latest: https://thibmeu.github.io/draft-meunier-privacypass-safe-er-tokens/draft-meunier-privacypass-safe-er-tokens.html
+  github: thibmeu/draft-meunier-privacypass-blindrsa-4096
+  latest: https://thibmeu.github.io/draft-meunier-privacypass-blindrsa-4096/draft-meunier-privacypass-blindrsa-4096.html
 
 author:
   - fullname: Thibault Meunier
